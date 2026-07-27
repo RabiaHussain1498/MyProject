@@ -1,0 +1,12 @@
+2026-07-27 18:27:27,803 - INFO - Deposit of 2500.00 received for Farooq
+2026-07-27 18:27:27,803 - INFO - Balance after deposit: 4000.00
+2026-07-27 18:27:27,804 - WARNING - Wrong type caused a runtime error: unsupported operand type(s) for +=: 'float' and 'str'
+2026-07-27 18:27:27,804 - WARNING - Withdrawal failed for Farooq: requested 10000.00, available 4000.00
+2026-07-27 18:27:27,804 - ERROR - Insufficient funds error raised for Farooq
+2026-07-27 18:27:27,804 - INFO - Available balance: 4000.00
+2026-07-27 20:00:47,601 - INFO - Deposit of 2500.00 received for Farooq
+2026-07-27 20:00:47,601 - INFO - Balance after deposit: 4000.00
+2026-07-27 20:00:47,601 - WARNING - Wrong type caused a runtime error: unsupported operand type(s) for +=: 'float' and 'str'
+2026-07-27 20:00:47,601 - WARNING - Withdrawal failed for Farooq: requested 10000.00, available 4000.00
+2026-07-27 20:00:47,601 - ERROR - Insufficient funds error raised for Farooq
+2026-07-27 20:00:47,602 - INFO - Available balance: 4000.00
